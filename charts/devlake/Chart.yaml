@@ -28,10 +28,10 @@ keywords:
 type: application
 
 # Chart version
-version: 1.0.3-beta19
+version: 1.0.3
 
 # devlake version
-appVersion: v1.0.3-beta19
+appVersion: v1.0.3
 
 dependencies:
   - condition: grafana.enabled

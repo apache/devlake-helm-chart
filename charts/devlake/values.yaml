@@ -17,7 +17,7 @@
 
 # replica count
 replicaCount: 1
-imageTag: v1.0.3-beta19
+imageTag: v1.0.3
 
 # image pull secrets
 imagePullSecrets: []
@@ -137,7 +137,7 @@ grafana:
     url: ""
   image:
     repository: apache/devlake-dashboard
-    tag: v1.0.3-beta19
+    tag: v1.0.3
   deploymentStrategy:
     type: Recreate
   adminPassword: ""
