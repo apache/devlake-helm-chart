@@ -2,6 +2,30 @@ apiVersion: v1
 entries:
   devlake:
   - apiVersion: v2
+    appVersion: v1.0.3
+    created: "2026-12-06T03:11:35.55170198Z"
+    dependencies:
+    - condition: grafana.enabled
+      name: grafana
+      repository: https://grafana.github.io/helm-charts
+      version: 9.3.2
+    description: Apache DevLake is an open-source dev data platform that ingests,
+      analyzes, and visualizes the fragmented data from DevOps tools to distill insights
+      for engineering productivity.
+    digest: 73ab821c5088136b597f3ab64b1df2a188bd3430fdb238fd56a1d207650d214b
+    home: https://devlake.apache.org/
+    icon: https://devlake.apache.org/img/logo.svg
+    keywords:
+    - devlake
+    name: devlake
+    sources:
+    - https://github.com/apache/devlake
+    - https://github.com/apache/devlake-helm-chart
+    type: application
+    urls:
+    - https://github.com/apache/devlake-helm-chart/releases/download/devlake-1.0.3/devlake-1.0.3.tgz
+    version: 1.0.3
+  - apiVersion: v2
     appVersion: v1.0.3-beta9
     created: "2026-01-15T13:24:16.118057894Z"
     dependencies:
@@ -3454,4 +3478,4 @@ entries:
     urls:
     - https://github.com/apache/incubator-devlake-helm-chart/releases/download/devlake-v0.14.2-1/devlake-v0.14.2-1.tgz
     version: v0.14.2-1
-generated: "2026-11-09T02:40:11.344565194Z"
+generated: "2026-12-06T03:11:35.552213858Z"
